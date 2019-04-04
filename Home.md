@@ -1,6 +1,6 @@
 # Welcome to the CleanDir wiki!
 
-This utility will go through a log file you created using the command: **dir <source path> /a:-D /s /B > [filename.log]** and will create in the same directory and output file (extension.log) will a list of REName instructions that will correct invalid file names and file paths that exist within your file structure.  
+This utility will go through a log file you created using the command: **dir _[source path]_ /a:-D /s /B > _[filename.log]_** and will create in the same directory and output file (extension.log) will a list of REName instructions that will correct invalid file names and file paths that exist within your file structure.  
 
 All comments in the log file reference back to the the input file thereby allowing you to trace the source of the change.
 
